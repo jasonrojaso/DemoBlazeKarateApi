@@ -1,0 +1,1828 @@
+23:49:28.710 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+23:49:29.320 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+23:49:29.320 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: null 
+23:49:29.500 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+1 > GET https://jsonplaceholder.typicode.com/users
+1 > Host: jsonplaceholder.typicode.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+
+
+23:49:29.501 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > POST https://jsonplaceholder.typicode.com/users
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 160
+1 > Host: jsonplaceholder.typicode.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"name":"Test User","username":"testuser","email":"test@user.com","address":{"street":"Has No Name","suite":"Apt. 123","city":"Electri","zipcode":"54321-6789"}}
+
+23:49:29.881 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 322
+1 < 200
+1 < Date: Tue, 17 Feb 2026 04:49:28 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Connection: keep-alive
+1 < access-control-allow-credentials: true
+1 < Cache-Control: max-age=43200
+1 < etag: W/"160d-1eMSsxeJRfnVLRBmYJSbCiJZ1qQ"
+1 < expires: -1
+1 < nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+1 < pragma: no-cache
+1 < report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=B%2FuQuBbpSjAYjlm%2F6L0%2Fq1k%2F9xvTexo8XnPe4S655Qk%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1761678399"}],"max_age":3600}
+1 < reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=B%2FuQuBbpSjAYjlm%2F6L0%2Fq1k%2F9xvTexo8XnPe4S655Qk%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1761678399"
+1 < Server: cloudflare
+1 < vary: Origin, Accept-Encoding
+1 < via: 2.0 heroku-router
+1 < x-content-type-options: nosniff
+1 < x-powered-by: Express
+1 < x-ratelimit-limit: 1000
+1 < x-ratelimit-remaining: 999
+1 < x-ratelimit-reset: 1761678430
+1 < Age: 10607
+1 < Accept-Ranges: bytes
+1 < cf-cache-status: HIT
+1 < Server-Timing: cfCacheStatus;desc="HIT"
+1 < Server-Timing: cfEdge;dur=3,cfOrigin;dur=0
+1 < CF-RAY: 9cf2a8883ad38b1f-MIA
+1 < alt-svc: h3=":443"; ma=86400
+[
+  {
+    "id": 1,
+    "name": "Leanne Graham",
+    "username": "Bret",
+    "email": "Sincere@april.biz",
+    "address": {
+      "street": "Kulas Light",
+      "suite": "Apt. 556",
+      "city": "Gwenborough",
+      "zipcode": "92998-3874",
+      "geo": {
+        "lat": "-37.3159",
+        "lng": "81.1496"
+      }
+    },
+    "phone": "1-770-736-8031 x56442",
+    "website": "hildegard.org",
+    "company": {
+      "name": "Romaguera-Crona",
+      "catchPhrase": "Multi-layered client-server neural-net",
+      "bs": "harness real-time e-markets"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Ervin Howell",
+    "username": "Antonette",
+    "email": "Shanna@melissa.tv",
+    "address": {
+      "street": "Victor Plains",
+      "suite": "Suite 879",
+      "city": "Wisokyburgh",
+      "zipcode": "90566-7771",
+      "geo": {
+        "lat": "-43.9509",
+        "lng": "-34.4618"
+      }
+    },
+    "phone": "010-692-6593 x09125",
+    "website": "anastasia.net",
+    "company": {
+      "name": "Deckow-Crist",
+      "catchPhrase": "Proactive didactic contingency",
+      "bs": "synergize scalable supply-chains"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Clementine Bauch",
+    "username": "Samantha",
+    "email": "Nathan@yesenia.net",
+    "address": {
+      "street": "Douglas Extension",
+      "suite": "Suite 847",
+      "city": "McKenziehaven",
+      "zipcode": "59590-4157",
+      "geo": {
+        "lat": "-68.6102",
+        "lng": "-47.0653"
+      }
+    },
+    "phone": "1-463-123-4447",
+    "website": "ramiro.info",
+    "company": {
+      "name": "Romaguera-Jacobson",
+      "catchPhrase": "Face to face bifurcated interface",
+      "bs": "e-enable strategic applications"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Patricia Lebsack",
+    "username": "Karianne",
+    "email": "Julianne.OConner@kory.org",
+    "address": {
+      "street": "Hoeger Mall",
+      "suite": "Apt. 692",
+      "city": "South Elvis",
+      "zipcode": "53919-4257",
+      "geo": {
+        "lat": "29.4572",
+        "lng": "-164.2990"
+      }
+    },
+    "phone": "493-170-9623 x156",
+    "website": "kale.biz",
+    "company": {
+      "name": "Robel-Corkery",
+      "catchPhrase": "Multi-tiered zero tolerance productivity",
+      "bs": "transition cutting-edge web services"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Chelsey Dietrich",
+    "username": "Kamren",
+    "email": "Lucio_Hettinger@annie.ca",
+    "address": {
+      "street": "Skiles Walks",
+      "suite": "Suite 351",
+      "city": "Roscoeview",
+      "zipcode": "33263",
+      "geo": {
+        "lat": "-31.8129",
+        "lng": "62.5342"
+      }
+    },
+    "phone": "(254)954-1289",
+    "website": "demarco.info",
+    "company": {
+      "name": "Keebler LLC",
+      "catchPhrase": "User-centric fault-tolerant solution",
+      "bs": "revolutionize end-to-end systems"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Mrs. Dennis Schulist",
+    "username": "Leopoldo_Corkery",
+    "email": "Karley_Dach@jasper.info",
+    "address": {
+      "street": "Norberto Crossing",
+      "suite": "Apt. 950",
+      "city": "South Christy",
+      "zipcode": "23505-1337",
+      "geo": {
+        "lat": "-71.4197",
+        "lng": "71.7478"
+      }
+    },
+    "phone": "1-477-935-8478 x6430",
+    "website": "ola.org",
+    "company": {
+      "name": "Considine-Lockman",
+      "catchPhrase": "Synchronised bottom-line interface",
+      "bs": "e-enable innovative applications"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Kurtis Weissnat",
+    "username": "Elwyn.Skiles",
+    "email": "Telly.Hoeger@billy.biz",
+    "address": {
+      "street": "Rex Trail",
+      "suite": "Suite 280",
+      "city": "Howemouth",
+      "zipcode": "58804-1099",
+      "geo": {
+        "lat": "24.8918",
+        "lng": "21.8984"
+      }
+    },
+    "phone": "210.067.6132",
+    "website": "elvis.io",
+    "company": {
+      "name": "Johns Group",
+      "catchPhrase": "Configurable multimedia task-force",
+      "bs": "generate enterprise e-tailers"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Nicholas Runolfsdottir V",
+    "username": "Maxime_Nienow",
+    "email": "Sherwood@rosamond.me",
+    "address": {
+      "street": "Ellsworth Summit",
+      "suite": "Suite 729",
+      "city": "Aliyaview",
+      "zipcode": "45169",
+      "geo": {
+        "lat": "-14.3990",
+        "lng": "-120.7677"
+      }
+    },
+    "phone": "586.493.6943 x140",
+    "website": "jacynthe.com",
+    "company": {
+      "name": "Abernathy Group",
+      "catchPhrase": "Implemented secondary concept",
+      "bs": "e-enable extensible e-tailers"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Glenna Reichert",
+    "username": "Delphine",
+    "email": "Chaim_McDermott@dana.io",
+    "address": {
+      "street": "Dayna Park",
+      "suite": "Suite 449",
+      "city": "Bartholomebury",
+      "zipcode": "76495-3109",
+      "geo": {
+        "lat": "24.6463",
+        "lng": "-168.8889"
+      }
+    },
+    "phone": "(775)976-6794 x41206",
+    "website": "conrad.com",
+    "company": {
+      "name": "Yost and Sons",
+      "catchPhrase": "Switchable contextually-based project",
+      "bs": "aggregate real-time technologies"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Clementina DuBuque",
+    "username": "Moriah.Stanton",
+    "email": "Rey.Padberg@karina.biz",
+    "address": {
+      "street": "Kattie Turnpike",
+      "suite": "Suite 198",
+      "city": "Lebsackbury",
+      "zipcode": "31428-2261",
+      "geo": {
+        "lat": "-38.2386",
+        "lng": "57.2232"
+      }
+    },
+    "phone": "024-648-3804",
+    "website": "ambrose.net",
+    "company": {
+      "name": "Hoeger LLC",
+      "catchPhrase": "Centralized empowering task-force",
+      "bs": "target end-to-end models"
+    }
+  }
+]
+
+23:49:29.881 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 375
+1 < 201
+1 < Date: Tue, 17 Feb 2026 04:49:28 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 216
+1 < Connection: keep-alive
+1 < access-control-allow-credentials: true
+1 < access-control-expose-headers: Location
+1 < Cache-Control: no-cache
+1 < etag: W/"d8-pYV7+YuMGP2hxHPU9ARrf97ifDA"
+1 < expires: -1
+1 < location: https://jsonplaceholder.typicode.com/users/11
+1 < nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+1 < pragma: no-cache
+1 < report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=WR9SpzuYjL1AkAcJOF44NpxEq6fV541oNZnmGzwwZ1k%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1771303768"}],"max_age":3600}
+1 < reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=WR9SpzuYjL1AkAcJOF44NpxEq6fV541oNZnmGzwwZ1k%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1771303768"
+1 < Server: cloudflare
+1 < vary: Origin, X-HTTP-Method-Override, Accept-Encoding
+1 < via: 2.0 heroku-router
+1 < x-content-type-options: nosniff
+1 < x-powered-by: Express
+1 < x-ratelimit-limit: 1000
+1 < x-ratelimit-remaining: 999
+1 < x-ratelimit-reset: 1771303772
+1 < cf-cache-status: DYNAMIC
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=2,cfOrigin;dur=71
+1 < CF-RAY: 9cf2a8883cd0b7f2-MIA
+1 < alt-svc: h3=":443"; ma=86400
+{
+  "name": "Test User",
+  "username": "testuser",
+  "email": "test@user.com",
+  "address": {
+    "street": "Has No Name",
+    "suite": "Apt. 123",
+    "city": "Electri",
+    "zipcode": "54321-6789"
+  },
+  "id": 11
+}
+
+23:49:29.890 [pool-2-thread-2] INFO  com.intuit.karate - [print] created id is:  11 
+23:49:29.896 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+2 > GET https://jsonplaceholder.typicode.com/users/1
+2 > Host: jsonplaceholder.typicode.com
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+2 > Accept-Encoding: gzip,deflate
+
+
+23:49:30.091 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 194
+2 < 200
+2 < Date: Tue, 17 Feb 2026 04:49:28 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Transfer-Encoding: chunked
+2 < Connection: keep-alive
+2 < access-control-allow-credentials: true
+2 < Cache-Control: max-age=43200
+2 < etag: W/"1fd-+2Y3G3w049iSZtw5t1mzSnunngE"
+2 < expires: -1
+2 < nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+2 < pragma: no-cache
+2 < report-to: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=8GVEQ9nDVvB%2BUtPEb3YHKi4N8SHKaiYH%2FXlY66SLUyo%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1771220530"}],"max_age":3600}
+2 < reporting-endpoints: heroku-nel="https://nel.heroku.com/reports?s=8GVEQ9nDVvB%2BUtPEb3YHKi4N8SHKaiYH%2FXlY66SLUyo%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1771220530"
+2 < Server: cloudflare
+2 < vary: Origin, Accept-Encoding
+2 < via: 2.0 heroku-router
+2 < x-content-type-options: nosniff
+2 < x-powered-by: Express
+2 < x-ratelimit-limit: 1000
+2 < x-ratelimit-remaining: 960
+2 < x-ratelimit-reset: 1771220568
+2 < Age: 23890
+2 < Server-Timing: cfCacheStatus;desc="HIT"
+2 < Server-Timing: cfEdge;dur=6,cfOrigin;dur=0
+2 < cf-cache-status: HIT
+2 < CF-RAY: 9cf2a889ece036f2-MIA
+2 < alt-svc: h3=":443"; ma=86400
+{
+  "id": 1,
+  "name": "Leanne Graham",
+  "username": "Bret",
+  "email": "Sincere@april.biz",
+  "address": {
+    "street": "Kulas Light",
+    "suite": "Apt. 556",
+    "city": "Gwenborough",
+    "zipcode": "92998-3874",
+    "geo": {
+      "lat": "-37.3159",
+      "lng": "81.1496"
+    }
+  },
+  "phone": "1-770-736-8031 x56442",
+  "website": "hildegard.org",
+  "company": {
+    "name": "Romaguera-Crona",
+    "catchPhrase": "Multi-layered client-server neural-net",
+    "bs": "harness real-time e-markets"
+  }
+}
+
+23:49:30.457 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 1 (0 remaining) classpath:examples/users/users.feature
+00:19:46.562 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+00:19:47.134 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:19:47.311 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:19:47.915 [main] DEBUG com.intuit.karate - response time in milliseconds: 601
+1 < 200
+1 < content-type: application/json
+1 < x-cloud-trace-context: 98b83880e8dd937712295742088217cf
+1 < date: Tue, 17 Feb 2026 05:19:46 GMT
+1 < server: Google Frontend
+1 < Content-Length: 3
+""
+
+
+00:19:47.925 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:19:47.927 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:19:48.192 [main] DEBUG com.intuit.karate - response time in milliseconds: 264
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: b4091343a5f298b6e4caffb8e6d3cfa8
+1 < date: Tue, 17 Feb 2026 05:19:46 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+00:19:48.209 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:19:48.211 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:19:48.497 [main] DEBUG com.intuit.karate - response time in milliseconds: 285
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 7937c131102b8f595e21dd0186ef82fc
+1 < date: Tue, 17 Feb 2026 05:19:47 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+"Auth_token: ZmFiaWFuX2thcmF0ZV8wMTE3NzE5MDU="
+
+
+00:19:48.505 [main] ERROR com.intuit.karate - classpath:demoblaze/demoblaze.feature:42
+And match response.Auth_token != null
+match failed: NOT_EQUALS
+  $ | is equal (NULL:NULL)
+  null
+  null
+
+classpath:demoblaze/demoblaze.feature:42
+00:19:48.517 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:19:48.520 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 50
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"wrong"}
+
+00:19:48.775 [main] DEBUG com.intuit.karate - response time in milliseconds: 255
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 85af81a840c342f84b533f227a2e464b
+1 < date: Tue, 17 Feb 2026 05:19:47 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"Wrong password."}
+
+
+00:23:40.022 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+00:23:40.595 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:23:40.769 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:23:41.143 [main] DEBUG com.intuit.karate - response time in milliseconds: 372
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 60a47949f6137ceac296a4be01a05a2a
+1 < date: Tue, 17 Feb 2026 05:23:39 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+00:23:41.152 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:23:41.153 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:23:41.437 [main] DEBUG com.intuit.karate - response time in milliseconds: 283
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 1fec62c0a20ddeba64547762dfd64401
+1 < date: Tue, 17 Feb 2026 05:23:39 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+00:23:41.454 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:23:41.456 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:23:41.767 [main] DEBUG com.intuit.karate - response time in milliseconds: 309
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: abf38b654d3f42d7dd31f949e3657540
+1 < date: Tue, 17 Feb 2026 05:23:40 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+"Auth_token: ZmFiaWFuX2thcmF0ZV8wMTE3NzE5MDU="
+
+
+00:23:41.774 [main] ERROR com.intuit.karate - classpath:demoblaze/demoblaze.feature:42
+And match response.Auth_token != null
+match failed: NOT_EQUALS
+  $ | is equal (NULL:NULL)
+  null
+  null
+
+classpath:demoblaze/demoblaze.feature:42
+00:23:41.783 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:23:41.785 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 50
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"wrong"}
+
+00:23:42.133 [main] DEBUG com.intuit.karate - response time in milliseconds: 346
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 3627f9f6122ff3f953d50759ca5e24bc
+1 < date: Tue, 17 Feb 2026 05:23:40 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"Wrong password."}
+
+
+00:26:00.448 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+00:26:01.015 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:26:01.185 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:26:01.635 [main] DEBUG com.intuit.karate - response time in milliseconds: 448
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: b8ee89dd7e9993064cbeaf16da6f07f4
+1 < date: Tue, 17 Feb 2026 05:26:00 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+00:26:01.645 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:26:01.647 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:26:01.908 [main] DEBUG com.intuit.karate - response time in milliseconds: 260
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 11e5cc9d1daa9dd2594d87fe2e83f6da
+1 < date: Tue, 17 Feb 2026 05:26:00 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+00:26:01.922 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:26:01.924 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:26:02.214 [main] DEBUG com.intuit.karate - response time in milliseconds: 289
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 7fdfd66fb9c7f7e177a74e8783597776
+1 < date: Tue, 17 Feb 2026 05:26:00 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+"Auth_token: ZmFiaWFuX2thcmF0ZV8wMTE3NzE5MDU="
+
+
+00:26:02.217 [main] INFO  com.intuit.karate - [print] "Auth_token: ZmFiaWFuX2thcmF0ZV8wMTE3NzE5MDU="
+ 
+00:26:02.222 [main] ERROR com.intuit.karate - classpath:demoblaze/demoblaze.feature:43
+And match response.Auth_token != null
+match failed: NOT_EQUALS
+  $ | is equal (NULL:NULL)
+  null
+  null
+
+classpath:demoblaze/demoblaze.feature:43
+00:26:02.232 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:26:02.233 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 50
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"wrong"}
+
+00:26:02.507 [main] DEBUG com.intuit.karate - response time in milliseconds: 274
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: ecade277cc528662474fd8f989a3ccc7
+1 < date: Tue, 17 Feb 2026 05:26:01 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"Wrong password."}
+
+
+00:29:00.312 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+00:29:00.882 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:29:01.062 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:29:01.537 [main] DEBUG com.intuit.karate - response time in milliseconds: 473
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: a3903063548575e9272f2077beb992d0;o=1
+1 < date: Tue, 17 Feb 2026 05:29:00 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+00:29:01.546 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:29:01.548 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:29:01.805 [main] DEBUG com.intuit.karate - response time in milliseconds: 256
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: cdf8376f45ad2ddde103b10dbf6bc35a
+1 < date: Tue, 17 Feb 2026 05:29:00 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+00:29:01.819 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:29:01.821 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:29:02.164 [main] DEBUG com.intuit.karate - response time in milliseconds: 343
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: d6223610fd8e69ee95b3a82f5f98d250
+1 < date: Tue, 17 Feb 2026 05:29:00 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+"Auth_token: ZmFiaWFuX2thcmF0ZV8wMTE3NzE5MDY="
+
+
+00:29:02.171 [main] ERROR com.intuit.karate - classpath:demoblaze/demoblaze.feature:42
+And match response contains { Auth_token: '#string' }
+match failed: CONTAINS
+  $ | data types don't match (STRING:MAP)
+  '"Auth_token: ZmFiaWFuX2thcmF0ZV8wMTE3NzE5MDY="
+'
+  {"Auth_token":"#string"}
+
+
+classpath:demoblaze/demoblaze.feature:42
+00:29:02.185 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:29:02.187 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 50
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"wrong"}
+
+00:29:02.428 [main] DEBUG com.intuit.karate - response time in milliseconds: 241
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 353ec4347466e154962a8f292cbd6813
+1 < date: Tue, 17 Feb 2026 05:29:00 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"Wrong password."}
+
+
+00:32:04.050 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+00:32:04.625 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:32:04.800 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:32:05.204 [main] DEBUG com.intuit.karate - response time in milliseconds: 400
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 1a536c04c3b771a2f345d7588a4cd42b
+1 < date: Tue, 17 Feb 2026 05:32:03 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+00:32:05.215 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:32:05.217 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:32:05.467 [main] DEBUG com.intuit.karate - response time in milliseconds: 248
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 2198ae9ea39bd49b1ac1ce9cc6299580
+1 < date: Tue, 17 Feb 2026 05:32:03 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+00:32:05.486 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:32:05.488 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:32:05.807 [main] DEBUG com.intuit.karate - response time in milliseconds: 318
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 33610ba1a625c5bd8d421b135e7466ed
+1 < date: Tue, 17 Feb 2026 05:32:04 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+"Auth_token: ZmFiaWFuX2thcmF0ZV8wMTE3NzE5MDY="
+
+
+00:32:05.809 [main] INFO  com.intuit.karate - [print] "Auth_token: ZmFiaWFuX2thcmF0ZV8wMTE3NzE5MDY="
+ 
+00:32:05.813 [main] ERROR com.intuit.karate - classpath:demoblaze/demoblaze.feature:43
+And match response.Auth_token != null
+match failed: NOT_EQUALS
+  $ | is equal (NULL:NULL)
+  null
+  null
+
+classpath:demoblaze/demoblaze.feature:43
+00:32:05.826 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:32:05.828 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"654321"}
+
+00:32:06.109 [main] DEBUG com.intuit.karate - response time in milliseconds: 279
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 00aec00656fab130b27a574e6060a3a7
+1 < date: Tue, 17 Feb 2026 05:32:04 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"Wrong password."}
+
+
+00:35:30.998 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+00:35:31.572 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:35:31.751 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:35:32.206 [main] DEBUG com.intuit.karate - response time in milliseconds: 454
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: f321a45ce6d73f8f04b3922aa7c86c32
+1 < date: Tue, 17 Feb 2026 05:35:30 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+00:35:32.217 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:35:32.219 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:35:32.472 [main] DEBUG com.intuit.karate - response time in milliseconds: 251
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 3da77c64fed58e406d8d8aa318db6b18
+1 < date: Tue, 17 Feb 2026 05:35:30 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+00:35:32.488 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:35:32.490 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:35:32.768 [main] DEBUG com.intuit.karate - response time in milliseconds: 277
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 68092a1d2405aaf8bcc3946c280b75f5
+1 < date: Tue, 17 Feb 2026 05:35:31 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+"Auth_token: ZmFiaWFuX2thcmF0ZV8wMTE3NzE5MDY="
+
+
+00:35:32.769 [main] INFO  com.intuit.karate - [print] "Auth_token: ZmFiaWFuX2thcmF0ZV8wMTE3NzE5MDY="
+ 
+00:35:32.773 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:35:32.775 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"654321"}
+
+00:35:33.044 [main] DEBUG com.intuit.karate - response time in milliseconds: 268
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 5b7f4aab81b7cfaa2086059155a1213c
+1 < date: Tue, 17 Feb 2026 05:35:31 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"Wrong password."}
+
+
+00:36:12.067 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+00:36:12.647 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:36:12.819 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 41
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian","password":"123456"}
+
+00:36:13.205 [main] DEBUG com.intuit.karate - response time in milliseconds: 384
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: c0d7dadd6f2015163f319244972284e3
+1 < date: Tue, 17 Feb 2026 05:36:11 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+00:36:13.217 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:36:13.219 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 41
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian","password":"123456"}
+
+00:36:13.499 [main] DEBUG com.intuit.karate - response time in milliseconds: 278
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 88ddbe7803d8e3ed98eadefa0c51ccb8
+1 < date: Tue, 17 Feb 2026 05:36:12 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+00:36:13.515 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:36:13.517 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 41
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian","password":"123456"}
+
+00:36:13.819 [main] DEBUG com.intuit.karate - response time in milliseconds: 302
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 7b86c35428ba9f88869824953247177f
+1 < date: Tue, 17 Feb 2026 05:36:12 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"Wrong password."}
+
+
+00:36:13.824 [main] INFO  com.intuit.karate - [print] {
+  "errorMessage": "Wrong password."
+}
+ 
+00:36:13.827 [main] ERROR com.intuit.karate - classpath:demoblaze/demoblaze.feature:43
+And match response contains 'Auth_token'
+match failed: CONTAINS
+  $ | data types don't match (MAP:STRING)
+  {"errorMessage":"Wrong password."}
+  'Auth_token'
+
+
+classpath:demoblaze/demoblaze.feature:43
+00:36:13.837 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:36:13.839 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 41
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian","password":"654321"}
+
+00:36:14.118 [main] DEBUG com.intuit.karate - response time in milliseconds: 279
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 73aa9237da3b8bf28aa72cca8874f7ed
+1 < date: Tue, 17 Feb 2026 05:36:12 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"Wrong password."}
+
+
+00:37:01.353 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+00:37:01.909 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:37:02.088 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 41
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian","password":"123456"}
+
+00:37:02.982 [main] DEBUG com.intuit.karate - response time in milliseconds: 888
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 68a79f6e0bb62f8a7fe008c56640616c
+1 < date: Tue, 17 Feb 2026 05:37:01 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+00:37:02.993 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:37:02.996 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 41
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian","password":"123456"}
+
+00:37:03.528 [main] DEBUG com.intuit.karate - response time in milliseconds: 532
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: bc05e2365884268c5dccc5505835e92f
+1 < date: Tue, 17 Feb 2026 05:37:02 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+00:37:03.540 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:37:03.542 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 41
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian","password":"123456"}
+
+00:37:04.122 [main] DEBUG com.intuit.karate - response time in milliseconds: 578
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 99e95e8797a74ad0b29a9cdfdaac5384
+1 < date: Tue, 17 Feb 2026 05:37:02 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"Wrong password."}
+
+
+00:37:04.127 [main] INFO  com.intuit.karate - [print] {
+  "errorMessage": "Wrong password."
+}
+ 
+00:37:04.131 [main] ERROR com.intuit.karate - classpath:demoblaze/demoblaze.feature:43
+And match response contains 'Auth_token'
+match failed: CONTAINS
+  $ | data types don't match (MAP:STRING)
+  {"errorMessage":"Wrong password."}
+  'Auth_token'
+
+
+classpath:demoblaze/demoblaze.feature:43
+00:37:04.142 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:37:04.143 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 41
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian","password":"654321"}
+
+00:37:04.409 [main] DEBUG com.intuit.karate - response time in milliseconds: 265
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: eff5075ee19e433b48969b1177247743
+1 < date: Tue, 17 Feb 2026 05:37:02 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"Wrong password."}
+
+
+00:37:19.754 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+00:37:20.314 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:37:20.489 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:37:20.828 [main] DEBUG com.intuit.karate - response time in milliseconds: 337
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 73a2bf68f0ed0e4b7a4bd6c25c88f9a9;o=1
+1 < date: Tue, 17 Feb 2026 05:37:19 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+00:37:20.841 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:37:20.844 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:37:21.120 [main] DEBUG com.intuit.karate - response time in milliseconds: 275
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: bbc17498b9e4187065059311b09998c4
+1 < date: Tue, 17 Feb 2026 05:37:19 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+00:37:21.137 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:37:21.138 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:37:21.412 [main] DEBUG com.intuit.karate - response time in milliseconds: 274
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 5c21fa681472974225cfe3b84b662e40
+1 < date: Tue, 17 Feb 2026 05:37:19 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+"Auth_token: ZmFiaWFuX2thcmF0ZV8wMTE3NzE5MDY="
+
+
+00:37:21.414 [main] INFO  com.intuit.karate - [print] "Auth_token: ZmFiaWFuX2thcmF0ZV8wMTE3NzE5MDY="
+ 
+00:37:21.419 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:37:21.421 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"654321"}
+
+00:37:22.020 [main] DEBUG com.intuit.karate - response time in milliseconds: 597
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 72ead7fb89a5f056a6b3fee041cb48a5
+1 < date: Tue, 17 Feb 2026 05:37:20 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"Wrong password."}
+
+
+00:41:07.375 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+00:41:07.929 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:41:08.103 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:41:08.480 [main] DEBUG com.intuit.karate - response time in milliseconds: 374
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 9f432b4080c1ed87fdfc7f169df5a548
+1 < date: Tue, 17 Feb 2026 05:41:06 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+00:41:08.489 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:41:08.492 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:41:08.753 [main] DEBUG com.intuit.karate - response time in milliseconds: 260
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 95ab8f7d9b44e0406b6ec6e2459b63ac
+1 < date: Tue, 17 Feb 2026 05:41:07 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+00:41:08.769 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:41:08.771 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:41:09.075 [main] DEBUG com.intuit.karate - response time in milliseconds: 302
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: ec215e180191bd21bc20702bc87aab49
+1 < date: Tue, 17 Feb 2026 05:41:07 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+"Auth_token: ZmFiaWFuX2thcmF0ZV8wMTE3NzE5MDY="
+
+
+00:41:09.083 [main] ERROR com.intuit.karate - classpath:demoblaze/demoblaze.feature:42
+And match response.Auth_token != null
+match failed: NOT_EQUALS
+  $ | is equal (NULL:NULL)
+  null
+  null
+
+classpath:demoblaze/demoblaze.feature:42
+00:41:09.093 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:41:09.095 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 50
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"wrong"}
+
+00:41:09.347 [main] DEBUG com.intuit.karate - response time in milliseconds: 250
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 871ce2b6e7ff3dbb7395659a0efd9204
+1 < date: Tue, 17 Feb 2026 05:41:07 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"Wrong password."}
+
+
+00:41:20.403 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+00:41:20.969 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:41:21.136 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:41:21.523 [main] DEBUG com.intuit.karate - response time in milliseconds: 385
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 171fab4c2ea98a885011cebcdc5b76ed
+1 < date: Tue, 17 Feb 2026 05:41:20 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+00:41:21.534 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:41:21.536 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:41:21.781 [main] DEBUG com.intuit.karate - response time in milliseconds: 245
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: c4031bb4626817c615b09d3139621b66
+1 < date: Tue, 17 Feb 2026 05:41:20 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+00:41:21.794 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:41:21.795 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:41:22.076 [main] DEBUG com.intuit.karate - response time in milliseconds: 280
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: f1dadda9ae31d2035916dc27b82a0cc8
+1 < date: Tue, 17 Feb 2026 05:41:20 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+"Auth_token: ZmFiaWFuX2thcmF0ZV8wMTE3NzE5MDY="
+
+
+00:41:22.080 [main] ERROR com.intuit.karate - classpath:demoblaze/demoblaze.feature:42
+And match response.Auth_token != null
+match failed: NOT_EQUALS
+  $ | is equal (NULL:NULL)
+  null
+  null
+
+classpath:demoblaze/demoblaze.feature:42
+00:41:22.089 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:41:22.092 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 50
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"wrong"}
+
+00:41:22.369 [main] DEBUG com.intuit.karate - response time in milliseconds: 276
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 4eb2dc4c23965a898f38ea22f3efd840
+1 < date: Tue, 17 Feb 2026 05:41:20 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"Wrong password."}
+
+
+00:41:40.272 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+00:41:40.824 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:41:40.995 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:41:41.344 [main] DEBUG com.intuit.karate - response time in milliseconds: 345
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 095f86a3e036f9b9fd0af820e80acd65
+1 < date: Tue, 17 Feb 2026 05:41:39 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+00:41:41.357 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:41:41.359 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:41:41.612 [main] DEBUG com.intuit.karate - response time in milliseconds: 251
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 846cd3f82a877dab5aace392f2a9c9e4
+1 < date: Tue, 17 Feb 2026 05:41:40 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+00:41:41.628 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:41:41.630 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:41:41.939 [main] DEBUG com.intuit.karate - response time in milliseconds: 308
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 41c875fa9924793e5447a772e9574da9
+1 < date: Tue, 17 Feb 2026 05:41:40 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+"Auth_token: ZmFiaWFuX2thcmF0ZV8wMTE3NzE5MDY="
+
+
+00:41:41.951 [main] ERROR com.intuit.karate - classpath:demoblaze/demoblaze.feature:42
+And match response.Auth_token != null
+match failed: NOT_EQUALS
+  $ | is equal (NULL:NULL)
+  null
+  null
+
+classpath:demoblaze/demoblaze.feature:42
+00:41:41.961 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:41:41.963 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 50
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"wrong"}
+
+00:41:42.224 [main] DEBUG com.intuit.karate - response time in milliseconds: 260
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 0c6501a18d6ae0241a51d248df6e57fd
+1 < date: Tue, 17 Feb 2026 05:41:40 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"Wrong password."}
+
+
+00:58:56.826 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+00:58:57.362 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:58:57.542 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:58:58.007 [main] DEBUG com.intuit.karate - response time in milliseconds: 463
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: aad705f891946d861db9f1f188484be7
+1 < date: Tue, 17 Feb 2026 05:58:56 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+00:58:58.018 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:58:58.021 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:58:58.297 [main] DEBUG com.intuit.karate - response time in milliseconds: 276
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 83ec39049b026482e880f4dac4c7e426
+1 < date: Tue, 17 Feb 2026 05:58:56 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+00:58:58.312 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:58:58.315 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+00:58:58.707 [main] DEBUG com.intuit.karate - response time in milliseconds: 390
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: e43a29dffbeb795e5bcccd739fd5d2ed
+1 < date: Tue, 17 Feb 2026 05:58:57 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+"Auth_token: ZmFiaWFuX2thcmF0ZV8wMTE3NzE5MDc="
+
+
+00:58:58.715 [main] ERROR com.intuit.karate - classpath:demoblaze/demoblaze.feature:42
+And match response.Auth_token != null
+match failed: NOT_EQUALS
+  $ | is equal (NULL:NULL)
+  null
+  null
+
+classpath:demoblaze/demoblaze.feature:42
+00:58:58.726 [main] INFO  com.intuit.karate - karate.env system property was: null 
+00:58:58.728 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 50
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"wrong"}
+
+00:58:58.996 [main] DEBUG com.intuit.karate - response time in milliseconds: 267
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 3f2d5343180f966e835b9dfb8b97cde0
+1 < date: Tue, 17 Feb 2026 05:58:57 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"Wrong password."}
+
+
+01:00:47.140 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+01:00:47.666 [main] INFO  com.intuit.karate - karate.env system property was: null 
+01:00:47.843 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+01:00:48.272 [main] DEBUG com.intuit.karate - response time in milliseconds: 426
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: b65b4b6b4e77822f979739c7aeb3c0f8
+1 < date: Tue, 17 Feb 2026 06:00:46 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+01:00:48.284 [main] INFO  com.intuit.karate - karate.env system property was: null 
+01:00:48.286 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+01:00:48.585 [main] DEBUG com.intuit.karate - response time in milliseconds: 298
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 56e138edb5dc966ddf7b6ddfb96507d6
+1 < date: Tue, 17 Feb 2026 06:00:47 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+01:00:48.605 [main] INFO  com.intuit.karate - karate.env system property was: null 
+01:00:48.607 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+01:00:48.932 [main] DEBUG com.intuit.karate - response time in milliseconds: 324
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 73f2fdddc3857061544b7f4e3c628a62
+1 < date: Tue, 17 Feb 2026 06:00:47 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+"Auth_token: ZmFiaWFuX2thcmF0ZV8wMTE3NzE5MDg="
+
+
+01:00:48.937 [main] INFO  com.intuit.karate - karate.env system property was: null 
+01:00:48.939 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 50
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"wrong"}
+
+01:00:49.303 [main] DEBUG com.intuit.karate - response time in milliseconds: 364
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 1ae91df2309b782c65f6926d50297404
+1 < date: Tue, 17 Feb 2026 06:00:47 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"Wrong password."}
+
+
+01:24:14.838 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+01:24:15.394 [main] INFO  com.intuit.karate - karate.env system property was: null 
+01:24:15.565 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+01:24:16.130 [main] DEBUG com.intuit.karate - response time in milliseconds: 562
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: ccf60cafeeb59d0b8b161dc3834000da
+1 < date: Tue, 17 Feb 2026 06:24:14 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+01:24:16.145 [main] INFO  com.intuit.karate - karate.env system property was: null 
+01:24:16.151 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/signup
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+01:24:16.407 [main] DEBUG com.intuit.karate - response time in milliseconds: 255
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: cb1d22b873cf28741784b1c13910c51d
+1 < date: Tue, 17 Feb 2026 06:24:14 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"This user already exist."}
+
+
+01:24:16.422 [main] INFO  com.intuit.karate - karate.env system property was: null 
+01:24:16.426 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 51
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"123456"}
+
+01:24:16.773 [main] DEBUG com.intuit.karate - response time in milliseconds: 347
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 222d346da0f65e3cd451e5ee38ac30ec
+1 < date: Tue, 17 Feb 2026 06:24:15 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+"Auth_token: ZmFiaWFuX2thcmF0ZV8wMTE3NzE5MDk="
+
+
+01:24:16.778 [main] INFO  com.intuit.karate - karate.env system property was: null 
+01:24:16.780 [main] DEBUG com.intuit.karate - request:
+1 > POST https://api.demoblaze.com/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 50
+1 > Host: api.demoblaze.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 > Accept-Encoding: gzip,deflate
+{"username":"fabian_karate_01","password":"wrong"}
+
+01:24:17.054 [main] DEBUG com.intuit.karate - response time in milliseconds: 274
+1 < 200
+1 < content-type: application/json
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 174650341b70ed42ca87a78a2a15cd9c
+1 < date: Tue, 17 Feb 2026 06:24:15 GMT
+1 < server: Google Frontend
+1 < Transfer-Encoding: chunked
+{"errorMessage":"Wrong password."}
+
+

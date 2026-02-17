@@ -1,0 +1,62 @@
+HALLAZGOS Y CONCLUSIONES DEL EJERCICIO
+
+1. OBJETIVO
+
+El objetivo del ejercicio fue validar mediante pruebas automatizadas
+los servicios REST de registro y autenticación del sitio Demoblaze.
+
+---
+
+2. HALLAZGOS PRINCIPALES
+
+3. El endpoint Signup permite la creación de usuarios nuevos correctamente.
+
+4. Cuando se intenta registrar un usuario existente,
+   el servicio responde correctamente indicando que el usuario ya existe.
+
+5. El endpoint Login retorna un token de autenticación cuando las
+   credenciales son válidas.
+
+6. Cuando las credenciales son incorrectas, el servicio retorna
+   una respuesta null en lugar de un mensaje de error.
+
+---
+
+3. OBSERVACIONES TÉCNICAS
+
+* El servicio Login no devuelve un JSON estándar, sino un STRING
+  con el formato:
+
+  "Auth_token: XXXXX"
+
+* Esto obliga a validar la respuesta como texto y no como objeto JSON.
+
+* Todos los endpoints responden con código HTTP 200 incluso cuando
+  ocurre un error lógico, lo cual no sigue completamente las buenas
+  prácticas REST.
+
+---
+
+4. BUENAS PRÁCTICAS IMPLEMENTADAS
+
+* Configuración centralizada mediante karate-config.js.
+* Uso de datos dinámicos para evitar conflictos de usuarios duplicados.
+* Automatización ejecutable mediante Maven.
+* Generación automática de reportes.
+
+---
+
+5. CONCLUSIÓN GENERAL
+
+Las pruebas automatizadas permitieron validar el comportamiento
+funcional de los servicios Signup y Login de DemoBlaze Store.
+
+Se identificaron diferencias respecto a estándares REST,
+especialmente en el manejo de errores y formato de respuestas.
+
+El uso de Karate Framework permitió implementar pruebas claras,
+mantenibles y fácilmente ejecutables en entornos de integración continua.
+
+---
+
+Autor: Jeison Fabián Rojas Orrego
